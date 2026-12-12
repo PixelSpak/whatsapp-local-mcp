@@ -1,0 +1,33 @@
+name: Bug report
+description: Something does not work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Do not paste real messages, names or phone numbers.** Replace them with placeholders."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you asked, which tool ran, and the error or wrong result.
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+    validations:
+      required: true
+  - type: input
+    id: whatsapp
+    attributes:
+      label: WhatsApp Desktop version
+  - type: input
+    id: client
+    attributes:
+      label: MCP client
+      description: Claude Desktop, Claude Code, Cursor, ...
+  - type: textarea
+    id: status
+    attributes:
+      label: Output of database_status (optional)
