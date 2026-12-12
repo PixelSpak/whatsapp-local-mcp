@@ -1,0 +1,22 @@
+[project]
+name = "whatsapp-local-mcp"
+version = "0.1.0"
+description = "Read-only MCP server that lets Claude and other AI agents search your WhatsApp history from the local WhatsApp Desktop database on macOS."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.30,<2"]
+keywords = ["mcp", "whatsapp", "claude", "model-context-protocol", "macos"]
+
+[project.scripts]
+whatsapp-local-mcp = "whatsapp_local_mcp.server:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/whatsapp_local_mcp"]
