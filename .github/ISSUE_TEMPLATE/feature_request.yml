@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest a new read-only capability.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like the agent to be able to do?
+    validations:
+      required: true
+  - type: checkboxes
+    id: readonly
+    attributes:
+      label: Scope
+      options:
+        - label: This is read-only (it does not send, edit or delete anything).
+          required: true

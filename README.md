@@ -1,5 +1,11 @@
 # whatsapp-local-mcp
 
+[![tests](https://github.com/PixelSpak/whatsapp-local-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/PixelSpak/whatsapp-local-mcp/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+![macOS](https://img.shields.io/badge/platform-macOS-lightgrey)
+![MCP](https://img.shields.io/badge/MCP-server-8A2BE2)
+
 A **read-only** MCP server that lets Claude (or any MCP-capable AI agent) search and read your WhatsApp history on macOS.
 
 It does not connect to WhatsApp at all. It reads the SQLite database that the official **WhatsApp Desktop** app already keeps on your Mac, opened read-only. No QR code, no second phone number, no unofficial WhatsApp client, no cloud service, no ban risk from WhatsApp's side.
@@ -108,6 +114,9 @@ Message text is written by other people. The server tells the agent to treat it 
 uv run --group dev pytest
 ```
 Tests use a small fake database; no real data is needed or included.
+
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md). Security issues: [SECURITY.md](SECURITY.md).
 
 ## License
 MIT. Not affiliated with WhatsApp or Meta.
